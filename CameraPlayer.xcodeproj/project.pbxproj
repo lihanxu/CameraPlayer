@@ -223,6 +223,8 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CameraPlayer/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "应用需要访问相机以捕获视频。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "应用需要访问麦克风以录制视频音频。";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIStatusBarHidden = NO;
@@ -259,6 +261,8 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = CameraPlayer/Info.plist;
+				INFOPLIST_KEY_NSCameraUsageDescription = "应用需要访问相机以捕获视频。";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "应用需要访问麦克风以录制视频音频。";
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
 				INFOPLIST_KEY_UIStatusBarHidden = NO;

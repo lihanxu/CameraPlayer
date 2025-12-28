@@ -1,5 +1,5 @@
 //
-//  ViewController.swift
+//  MainViewController.swift
 //  CameraPlayer
 //
 //  Created by Hansen on 2025/12/28.
@@ -8,7 +8,7 @@
 import SnapKit
 import UIKit
 
-class ViewController: UIViewController, UITableViewDataSource, UITableViewDelegate {
+class MainViewController: UIViewController, UITableViewDataSource, UITableViewDelegate {
     /// 功能枚举
     enum Function: String, CaseIterable {
         case videoCapture = "视频采集"
@@ -23,8 +23,8 @@ class ViewController: UIViewController, UITableViewDataSource, UITableViewDelega
 
     override func viewDidLoad() {
         super.viewDidLoad()
-
         title = "CameraPlayer"
+        view.backgroundColor = .systemBackground
         setupFunctionView()
     }
 

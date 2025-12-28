@@ -1,16 +1,22 @@
 PODS:
+  - CocoaLumberjack/Core (3.9.0)
+  - CocoaLumberjack/Swift (3.9.0):
+    - CocoaLumberjack/Core
   - SnapKit (5.7.1)
 
 DEPENDENCIES:
+  - CocoaLumberjack/Swift
   - SnapKit (~> 5.7.1)
 
 SPEC REPOS:
   trunk:
+    - CocoaLumberjack
     - SnapKit
 
 SPEC CHECKSUMS:
+  CocoaLumberjack: 5644158777912b7de7469fa881f8a3f259c2512a
   SnapKit: d612e99e678a2d3b95bf60b0705ed0a35c03484a
 
-PODFILE CHECKSUM: a7d1a0fb8cf43870ac4ed6d5aa3de1e197470d87
+PODFILE CHECKSUM: 4dfd27d2cd8d7aa518a84f60ecfe148f05cf6a3f
 
 COCOAPODS: 1.16.2
